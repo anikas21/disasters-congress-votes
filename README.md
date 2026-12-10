@@ -46,6 +46,17 @@ Go in this order:
 
 All data is saved in the `data` folder as the notebooks run!
 
+## Data and Video Links
+
+The processed data files are too big for GitHub, so they're shared here: [https://drive.google.com/file/d/1OugHS-zv8e3vs0ly0Q2q_e8H7Qc7yBlV/view?usp=sharing]
+
+Unzip this file and put everything inside it into data/processed/. With these files in place, you can skip fema, voteview, govinfo and database and run disaster_charts.ipynb, clustering.ipynb and model.ipynb directly. To rebuild everything from scratch instead, run all 7 notebooks in order (this needs internet access).
+
+Video presentation: [https://drive.google.com/file/d/1OugHS-zv8e3vs0ly0Q2q_e8H7Qc7yBlV/view?usp=sharing]
+
+## Running on CodeBench
+
+The notebooks are uploaded to CodeBench in the same folder layout as this repo (notebooks/ and data/processed/). The smaller data files are included in data/processed/. For the larger files (model_data.csv, votes_clean.csv and project.db), download the data link above and put them in data/processed/.
 
 ## The database
 
