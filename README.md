@@ -71,7 +71,6 @@ It has five tables:
 - **env_rollcalls**: the 602 votes on environmental bills (congress, chamber, rollnumber, date, bill, policy_area, vote_question)
 
 The tables connect on `congress + chamber + rollnumber` (votes to roll calls) and `congress + icpsr` (votes to members). 
-```
 
 ## Data sources
 
