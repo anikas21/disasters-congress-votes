@@ -52,7 +52,7 @@ The processed data files are too big for GitHub, so they're shared here: [https:
 
 Unzip this file and put everything inside it into data/processed/. With these files in place, you can skip fema, voteview, govinfo and database and run disaster_charts.ipynb, clustering.ipynb and model.ipynb directly. To rebuild everything from scratch instead, run all 7 notebooks in order (this needs internet access).
 
-Video presentation: [https://drive.google.com/file/d/1OugHS-zv8e3vs0ly0Q2q_e8H7Qc7yBlV/view?usp=sharing]
+Video presentation: [https://drive.google.com/file/d/17RGW6kUX8rcJ800S2NXED6zfdECUOMUo/view?usp=sharing]
 
 ## Running on CodeBench
 
